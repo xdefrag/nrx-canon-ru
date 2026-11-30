@@ -197,3 +197,40 @@ a.term:hover::after, a.term:focus-visible::after {
   padding: 0.25rem 0.6rem;
   cursor: pointer;
 }
+
+/* Превью статей Википедии при наведении */
+.wiki-preview {
+  position: fixed;
+  z-index: 1000;
+  display: flex;
+  gap: 0.75rem;
+  max-width: 380px;
+  padding: 0.7rem 0.8rem;
+  background: var(--body-background);
+  color: var(--body-font-color);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  font-size: var(--font-size-smaller);
+  line-height: 1.4;
+  pointer-events: none;
+}
+.wiki-preview[hidden] { display: none; }
+.wiki-preview-media { flex: 0 0 auto; }
+.wiki-preview-media img {
+  display: block;
+  width: 72px;
+  height: auto;
+  max-height: 112px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.wiki-preview-text { min-width: 0; }
+.wiki-preview-title { font-weight: 600; margin-bottom: 0.15rem; }
+.wiki-preview-desc { color: var(--gray-500); font-size: var(--font-size-smallest); margin-bottom: 0.3rem; }
+.wiki-preview-extract {
+  margin: 0;
+  max-height: 9.5rem;
+  overflow: hidden;
+}
+.wiki-preview-source { margin-top: 0.35rem; color: var(--gray-500); font-size: var(--font-size-smallest); }

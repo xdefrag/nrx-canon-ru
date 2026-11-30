@@ -1,0 +1,8 @@
+<meta name="theme-color" content="#2d353b" media="(prefers-color-scheme: dark)">
+<script>
+  /* Выбранная тема (светлая, тёмная или как в системе) применяется до отрисовки страницы */
+  try {
+    var t = localStorage.getItem("canon-theme");
+    if (t === "light" || t === "dark") document.documentElement.dataset.theme = "everforest-" + t;
+  } catch (e) {}
+</script>

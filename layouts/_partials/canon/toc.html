@@ -1,0 +1,21 @@
+{{- /* Оглавление сборника или одного раздела. Контекст: dict "section" "Major Works" (необязательно) */ -}}
+{{- $idx := partialCached "canon/index" site -}}
+{{- $only := .section -}}
+<ul class="canon-toc">
+{{- range $it := $idx.order -}}
+  {{- if and (ne $it.kind "part") (or (not $only) (eq $it.section_en $only)) -}}
+  <li>
+    {{ partial "canon/link" (dict "idx" $idx "item" $it) }}
+    {{- if index $idx.pages $it.slug }} <span class="canon-en" lang="en">{{ $it.title_en }}</span>{{ end }}
+    <span class="canon-by">— {{ $it.author }}</span>
+    {{- if eq $it.kind "hub" -}}
+    <ul>
+      {{- range $p := where $idx.order "parent" $it.slug -}}
+      <li>{{ partial "canon/link" (dict "idx" $idx "item" $p) }}{{ if index $idx.pages $p.slug }} <span class="canon-en" lang="en">{{ $p.title_en }}</span>{{ end }}</li>
+      {{- end -}}
+    </ul>
+    {{- end -}}
+  </li>
+  {{- end -}}
+{{- end -}}
+</ul>

@@ -1,0 +1,1007 @@
+# Глоссарий «Неореакционного канона».
+# kind:    translated — в тексте стоит русский термин, оригинал в подсказке
+#          latin      — в тексте остаётся латиница, в подсказке краткое пояснение
+# status:  established — закрепившийся русский вариант
+#          adjacent    — общепринятый термин смежной дисциплины (по конкретному изданию не сверялся)
+#          translator  — вариант переводчика
+#          latin       — оставлен латиницей
+#          review      — перевод не решён: остаётся латиницей и попадает в список «На согласование»
+# decided: true — вариант утверждён владельцем перевода
+# tip:     пояснение в подсказке (для латиницы обязательно; для переведённых добавляется к оригиналу)
+# where:   slug страницы из data/canon.json или название эссе, где термин вводится
+# В текстах термин размечается как [слово в нужном падеже](term:id).
+- id: dark-enlightenment
+  en: Dark Enlightenment
+  ru: Тёмное Просвещение
+  kind: translated
+  status: established
+  author: Ник Ланд, 2012
+  definition: >-
+    Название цикла Ланда и, шире, всего течения. У Ланда — «последовательное» гоббсовское
+    просвещение без руссоистской веры в народное самовыражение: там, где прогрессивное
+    просвещение видит политические идеалы, тёмное видит аппетиты. С прописных — когда это имя
+    течения; со строчных — когда Ланд сам пишет dark enlightenment как описательное выражение.
+  rejected: [Мрачное Просвещение, Тёмное Возрождение]
+  source: >-
+    Так в русских книжных изданиях о неореакции
+    (<a href="https://books.yandex.ru/books/uqEstuSb/read-online">Д. Герасимов, «Тёмное просвещение»</a>;
+    <a href="https://litres.com/book/yarvin-kertis/temnoe-prosveschenie-amerikanskie-konservatory-protiv-imperi-69325852/read/">сборник К. Ярвина, изд. «Родина», 2023</a>).
+  where: [the-dark-enlightenment-part-1, introduction-to-the-neoreaction]
+
+- id: neoreaction
+  en: Neoreaction, neo-reaction (NRx); neoreactionary
+  ru: неореакция; неореакционер, неореакционный
+  kind: translated
+  status: established
+  author: самоназвание течения; у Ланда — neo-reactionaries
+  definition: >-
+    Течение, отвергающее демократию и эгалитаризм как итог пятисотлетнего проекта реформ и
+    предлагающее вернуться к традиционным формам правления либо «формализовать» власть.
+    В сборнике встречаются синонимы nu-reaction (оставлен латиницей) и Тёмное Просвещение.
+    Написание через дефис (neo-reaction) в переводе не различается.
+  rejected: [неореакционизм, неореакционист]
+  source: >-
+    «Неореакция (NRx)», «неореакционеры» — в
+    <a href="https://books.yandex.ru/books/uqEstuSb/read-online">книге Д. Герасимова</a> и в русском издании
+    <a href="https://books.yandex.ru/books/XQqaDHKX/read-online">Юк Хуэя, «Фрагментация будущего»</a>.
+  where: [introduction-to-the-neoreaction, the-dark-enlightenment-part-1]
+
+- id: cathedral
+  en: the Cathedral
+  ru: Собор
+  kind: translated
+  status: established
+  author: Менциус Молдбаг
+  definition: >-
+    Правящая сущность демократического строя: университеты, пресса и связанная с ними
+    бюрократия, которые без единого центра вырабатывают и распространяют обязательное
+    мировоззрение. У Ланда — «подлинно господствующая инстанция демократического политического
+    строя». Всегда с прописной.
+  rejected: [Кафедрал, Кафедральный собор, Храм]
+  source: >-
+    «Собор» — в <a href="https://books.yandex.ru/books/uqEstuSb/read-online">книге Д. Герасимова</a>,
+    в названии русского сборника Ярвина («…против Империи и Собора») и в
+    <a href="https://vk.ru/@technocom_group-chto-takoe-sobor">русскоязычных обзорах</a>.
+  where: [the-dark-enlightenment-part-1, "An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: exit
+  en: Exit
+  ru: выход
+  kind: translated
+  status: established
+  author: Альберт Хиршман; в неореакцию перенесён Молдбагом, Патри Фридманом и Ландом
+  definition: >-
+    Возможность покинуть организацию или государство вместо попыток повлиять на них изнутри.
+    Для неореакции свободный выход — единственная настоящая гарантия против дурного правления.
+    С прописной — только там, где так в оригинале (Voice-vs-Exit).
+  rejected: [уход, исход, бегство]
+  source: >-
+    Русское издание Хиршмана — <a href="https://wciom.ru/book-article/vykhod-golos-i-vernost-reakcija-na-upadok-firm-organizacii-i-gosudarstv">«Выход, голос и верность»</a>.
+    В публицистике встречается и «уход, протест и лояльность»
+    (<a href="https://www.vedomosti.ru/opinion/articles/2012/01/20/uhod_protest_i_loyalnost">«Ведомости»</a>), но книжный вариант — «выход».
+  where: [the-dark-enlightenment-part-1]
+
+- id: voice
+  en: Voice
+  ru: голос
+  kind: translated
+  status: established
+  author: Альберт Хиршман
+  definition: >-
+    Попытка изменить положение дел, высказываясь и участвуя, а не уходя. У Ланда «голос» — это
+    сама демократия в её руссоистском изводе: государство как представление народной воли.
+  rejected: [протест, право голоса]
+  source: >-
+    По русскому изданию Хиршмана — <a href="https://wciom.ru/book-article/vykhod-golos-i-vernost-reakcija-na-upadok-firm-organizacii-i-gosudarstv">«Выход, голос и верность»</a>.
+  where: [the-dark-enlightenment-part-1]
+
+- id: formalism
+  en: Formalism; to formalize
+  ru: формализм; формализовать
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  definition: >-
+    Принцип Молдбага: установить, кто обладает властью на деле, и закрепить это как формальную,
+    передаваемую собственность, чтобы за власть больше не приходилось бороться.
+  note: Прямая калька; с русским литературоведческим «формализмом» не связан.
+  where: [the-dark-enlightenment-part-1, "A Formalist Manifesto"]
+
+- id: neocameralism
+  en: Neocameralism, neo-cameralism
+  ru: неокамерализм; неокамералист, неокамералистский
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  definition: >-
+    Государство как бизнес, владеющий страной: собственность на него разделена на акции,
+    акционеры избирают совет, совет нанимает управляющих, жители — клиенты. Назван в честь
+    камерализма Фридриха Великого.
+  note: Калька по устоявшемуся историческому термину «камерализм».
+  where: [the-dark-enlightenment-part-1]
+
+- id: universalism
+  en: Universalism
+  ru: Универсализм
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  definition: >-
+    Имя, которое Молдбаг даёт господствующей идеологии Запада, понимая её как нетеистическую
+    христианскую секту кальвинистской линии. Почти синонимы у него — прогрессивизм,
+    мультикультурализм, либерализм, политкорректность. С прописной, как у автора.
+  where: [the-dark-enlightenment-part-1]
+
+- id: progressivism
+  en: Progressivism; progressive
+  ru: прогрессивизм; прогрессист, прогрессистский
+  kind: translated
+  status: adjacent
+  definition: >-
+    Вера в то, что общество можно и должно последовательно улучшать реформами в сторону
+    равенства; в сборнике — главный противник. «Прогрессист» — носитель этих взглядов;
+    «прогрессивный» оставлен для нейтрального смысла (progressive enlightenment —
+    «прогрессивное просвещение»).
+  rejected: [прогрессизм, прогрессивист]
+  where: [introduction-to-the-neoreaction, the-dark-enlightenment-part-1]
+
+- id: whig-history
+  en: Whig history; Whig; Old Whig
+  ru: виговская история; виг; «старый виг»
+  kind: translated
+  status: adjacent
+  author: термин Герберта Баттерфилда (1931)
+  definition: >-
+    Взгляд на историю как на неизбежное движение от тёмного прошлого к свободе и прогрессу.
+    «Старый виг» — самоназвание Хайека, отказавшегося считать себя консерватором.
+  rejected: [вигская история, история вигов]
+  where: [the-dark-enlightenment-part-1, "An Open Letter to Open-Minded Progressives"]
+
+- id: time-preference
+  en: Time preference
+  ru: временное предпочтение
+  kind: translated
+  status: adjacent
+  author: австрийская школа; у Ланда — через Хоппе
+  definition: >-
+    Степень, в которой настоящее благо предпочитается будущему. Низкое временное предпочтение
+    означает готовность откладывать и накапливать; по Хоппе и Ланду, цивилизация как процесс и
+    есть его снижение, а демократия его обостряет.
+  rejected: [предпочтение времени, временна́я преференция]
+  where: [the-dark-enlightenment-part-1]
+
+- id: sovereignty
+  en: Sovereignty; sovereign; sovereign power
+  ru: суверенитет; суверен; суверенная власть
+  kind: translated
+  status: adjacent
+  definition: >-
+    Высшая власть, над которой нет другой власти. Исходное для неореакции гоббсовское положение:
+    суверенитет нельзя ни упразднить, ни разделить, ни ограничить — можно только решить, кому он
+    принадлежит.
+  where: [the-dark-enlightenment-part-1]
+
+- id: private-law-society
+  en: Private law society
+  ru: общество частного права
+  kind: translated
+  status: translator
+  author: Ханс-Херман Хоппе
+  definition: >-
+    Анархо-капиталистический идеал Хоппе: порядок, в котором право и защиту предоставляют
+    конкурирующие частные агентства, а государства нет.
+  where: [the-dark-enlightenment-part-1]
+
+- id: modernity
+  en: Modernity
+  ru: модерн
+  kind: translated
+  status: adjacent
+  definition: >-
+    Эпоха, начатая Просвещением, и её устройство. Переводится как «модерн» (не «современность»),
+    как принято в русской философской литературе.
+  rejected: [современность, модерность]
+  where: [the-dark-enlightenment-part-1]
+
+- id: patchwork
+  en: Patchwork
+  ru: Патчворк
+  kind: translated
+  status: established
+  decided: true
+  tip: мир из множества небольших суверенных государств-корпораций, конкурирующих за жителей
+  author: Менциус Молдбаг
+  definition: >-
+    Мир из множества небольших суверенных государств-корпораций, конкурирующих за жителей.
+    В сборнике слово встречается всего дважды.
+  rejected: [Лоскутное одеяло]
+  source: >-
+    «Патчворк» — принятое русское название (решение владельца перевода). В книжной литературе
+    встречается и производное «лоскутный суверенитет»
+    (<a href="https://books.yandex.ru/books/uqEstuSb/read-online">Д. Герасимов</a>).
+  where: []
+
+- id: degenerative-ratchet
+  en: Degenerative ratchet
+  ru: дегенеративный храповик
+  kind: translated
+  status: established
+  author: Ник Ланд
+  definition: >-
+    Механизм, при котором демократическая политика может сдвигаться только в одну сторону —
+    к расширению государства и перераспределения, — а обратный ход невозможен.
+  source: >-
+    Так в <a href="https://vk.ru/@technocom_group-chto-takoe-sobor">русскоязычном обзоре</a>.
+  where: ["The Dark Enlightenment, Part 2"]
+
+- id: red-pill
+  en: Red pill
+  ru: красная таблетка
+  kind: translated
+  status: adjacent
+  definition: >-
+    Образ из «Матрицы»: добровольный отказ от общепринятой картины мира. Название одного из
+    разделов сборника.
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: trichotomy
+  en: Trichotomy
+  ru: Трихотомия
+  kind: translated
+  status: translator
+  author: Spandrell; развита Ландом
+  definition: >-
+    Деление неореакции на три ветви: религиозно-традиционалистскую (theonomists — теономисты),
+    этнонационалистскую (ethno-nationalists) и технокоммерческую (techno-commercialists —
+    технокоммерциалисты).
+  where: ["Trichotomy"]
+
+- id: hbd
+  en: HBD, human biodiversity
+  ru: HBD, «биоразнообразие человека»
+  kind: translated
+  status: translator
+  definition: >-
+    Самоназвание круга авторов, утверждающих, что групповые различия между людьми имеют
+    наследственную основу. Сокращение остаётся латиницей, расшифровка даётся по-русски.
+  where: []
+
+- id: castes
+  en: Brahmin, Vaisya, Dalit
+  ru: брахманы, вайшьи, далиты
+  kind: translated
+  status: adjacent
+  author: Менциус Молдбаг
+  definition: >-
+    Названия «каст» американского общества у Молдбага, заимствованные из индийской варновой
+    системы: брахманы — образованный класс, вайшьи — средний класс, далиты — низы.
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: orwell-parties
+  en: Inner Party, Outer Party
+  ru: Внутренняя партия, Внешняя партия
+  kind: translated
+  status: adjacent
+  decided: true
+  author: Джордж Оруэлл; у Молдбага — о двух американских партиях
+  definition: >-
+    Термины из «1984». Молдбаг называет Внутренней партией демократов (партию самого Собора),
+    Внешней — республиканцев (допущенную, но бессильную оппозицию).
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: receiver
+  en: Receiver
+  ru: Управляющий
+  kind: translated
+  status: translator
+  decided: true
+  author: Менциус Молдбаг
+  definition: >-
+    Лицо, которому при «суверенном банкротстве» государства временно передаётся вся полнота
+    власти для его реорганизации. В праве о банкротстве receiver — конкурсный управляющий.
+  where: ["An Open Letter to Open-Minded Progressives, Part 10"]
+
+- id: polygon
+  en: Polygon, Apparat
+  ru: Polygon, Аппарат
+  kind: latin
+  status: latin
+  decided: true
+  tip: у Молдбага — сеть институтов, составляющих действительную власть
+  author: Менциус Молдбаг
+  definition: >-
+    Название, которое Молдбаг даёт совокупности институтов действительной власти: постоянной
+    гражданской службе вместе с официальной печатью и НКО (в части 8 также называется «Аппаратом»).
+  note: Транслитерация Polygon исключена — по-русски «полигон» означает испытательную площадку.
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: demotism
+  en: Demotism; demotist, post-demotist
+  ru: демотизм; демотистский, постдемотистский
+  kind: translated
+  status: established
+  decided: true
+  tip: правление «от имени народа»; у Молдбага объединяет демократию, коммунизм и фашизм
+  author: Менциус Молдбаг
+  definition: >-
+    Всякое правление, обосновывающее себя волей народа. В это понятие Молдбаг включает и
+    демократию, и коммунизм, и фашизм.
+  source: Транслитерация принята в русскоязычном кругу читателей неореакции (решение владельца перевода).
+  where: [the-dark-enlightenment-part-1]
+
+- id: gov-corp
+  en: gov-corp
+  ru: gov-corp
+  kind: latin
+  status: latin
+  tip: государство-корпорация, которым владеют акционеры
+  author: Ник Ланд
+  definition: >-
+    Сокращение Ланда для государства, превращённого в акционерную корпорацию по
+    неокамералистскому проекту Молдбага.
+  where: [the-dark-enlightenment-part-1]
+
+- id: thede
+  en: thede; elthede
+  ru: thede
+  kind: latin
+  status: latin
+  tip: группа, с которой человек себя отождествляет; «свои»; elthede — чужая группа
+  author: nydwracu
+  definition: >-
+    Группа, к которой человек себя относит и которой лоялен; elthede — чужая группа.
+    Слово возрождено из древнеанглийского, поэтому thede и elthede остаются латиницей.
+  where: ["An Introduction to Group Dynamics"]
+
+- id: gnon
+  en: Gnon
+  ru: Gnon
+  kind: latin
+  status: latin
+  tip: «Бог Природы или Природа» — сокращение Nature or Nature's God, прочитанное наоборот
+  author: Ник Ланд
+  definition: >-
+    Условное имя для того, что устанавливает законы реальности независимо от того, считать ли
+    это Богом или природой.
+  where: []
+
+- id: horrorism
+  en: Horrorism
+  ru: хорроризм
+  kind: translated
+  status: translator
+  decided: true
+  tip: неологизм Ланда; название одного из эссе сборника
+  author: Ник Ланд
+  definition: >-
+    У Ланда — стратегия, которая приводит противника в ужас сознанием того, что
+    прогрессистская «праксис» обречена, вместо терроризирования его врагов.
+  note: Принято — «хорроризм».
+  where: ["Horrorism"]
+
+- id: nu-reaction
+  en: nu-reaction
+  ru: nu-reaction
+  kind: latin
+  status: latin
+  tip: ещё одно название неореакции
+  definition: Сетевой синоним слова «неореакция».
+  where: [introduction-to-the-neoreaction]
+
+- id: schelling-point
+  en: Schelling point
+  ru: точка Шеллинга
+  kind: translated
+  status: adjacent
+  author: Томас Шеллинг
+  definition: >-
+    Решение, на котором люди сходятся без сговора, потому что оно кажется естественным или
+    заметным.
+  rejected: [фокальная точка]
+  where: []
+
+- id: dunbar-number
+  en: Dunbar's number
+  ru: число Данбара
+  kind: translated
+  status: adjacent
+  author: Робин Данбар
+  definition: Предел числа устойчивых личных связей, которые способен поддерживать человек.
+  where: ["Clausewitz, Lenin, Robin Dunbar"]
+
+- id: signaling
+  en: Signaling
+  ru: сигнализирование
+  kind: translated
+  status: translator
+  definition: >-
+    Поведение, цель которого — показать другим свою принадлежность, статус или добродетель.
+  rejected: [сигналинг, подача сигналов]
+  where: ["Wittgenstein, Ideology, and Signaling"]
+
+- id: palingenesis
+  en: Palingenesis
+  ru: палингенез
+  kind: translated
+  status: adjacent
+  author: в политической теории — Роджер Гриффин
+  definition: Возрождение общества через обновление; ключевое понятие теории фашизма у Гриффина.
+  where: ["Transhumanism and Palingenesis"]
+
+- id: memeplex
+  en: Memeplex
+  ru: мемплекс
+  kind: translated
+  status: adjacent
+  definition: Комплекс взаимно поддерживающих друг друга идей-мемов.
+  where: []
+
+- id: cognitive-miser
+  en: Cognitive miser
+  ru: когнитивный скупец
+  kind: translated
+  status: adjacent
+  definition: >-
+    Представление о человеке как о существе, экономящем умственные усилия и предпочитающем
+    простые суждения.
+  where: ["Conservatism and the Cognitive Miser"]
+
+- id: manufactured-consent
+  en: Manufactured consent
+  ru: производство согласия
+  kind: translated
+  status: adjacent
+  author: Уолтер Липпман; Эдвард Херман и Ноам Хомский
+  definition: Формирование общественного согласия средствами массовой информации.
+  where: ["The Cathedral and the Bizarre"]
+
+- id: reset
+  en: Reset; restoration; soft reset, hard reset
+  ru: перезагрузка; реставрация; мягкая перезагрузка, жёсткая перезагрузка
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  definition: >-
+    У Молдбага — полная замена действующего режима без революции: «перезагрузка — не революция».
+    В части 9 «Открытого письма» различаются мягкая перезагрузка (отделение образования и печати от
+    государства) и жёсткая перезагрузка (национализация и ликвидация институтов Собора).
+  where: ["An Open Letter to Open-Minded Progressives, Part 8", "An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: deep-heritage
+  en: Deep heritage
+  ru: глубинное наследие
+  kind: translated
+  status: translator
+  definition: >-
+    Унаследованные обычаи, нормы и склонности, которые сложились без чьего-либо замысла и, по
+    мнению неореакционеров, определяют общественные исходы сильнее, чем идеология.
+  where: [the-reactionary-consensus, trichotomy]
+
+- id: realism
+  en: Race realism, sex realism
+  ru: расовый реализм, половой реализм
+  kind: translated
+  status: translator
+  definition: >-
+    Самоназвание позиций, утверждающих, что расовые и половые различия реальны и значимы для
+    устройства общества.
+  where: [the-reactionary-consensus, what-unites-neoreaction]
+
+- id: reactosphere
+  en: Reactosphere
+  ru: реактосфера
+  kind: translated
+  status: translator
+  decided: true
+  definition: Совокупность реакционных и неореакционных блогов.
+  note: Калька по образцу «блогосферы». Подтвердите или замените.
+  where: [the-reactionary-consensus]
+
+- id: cathedralize
+  en: to Cathedralize
+  ru: соборизировать
+  kind: translated
+  status: translator
+  decided: true
+  author: Nick B. Steves
+  definition: Поглотить идею Собором и тем самым обезвредить её.
+  note: >-
+    Окказиональный глагол от Cathedral; латиницей в русской фразе он не склоняется, поэтому дан
+    по-русски. Варианты: «особорить», «поглотить Собором».
+  where: [the-reactionary-consensus]
+
+- id: manosphere
+  en: Manosphere
+  ru: маносфера
+  kind: translated
+  status: translator
+  definition: >-
+    Сеть блогов и форумов о мужских интересах, отношениях полов и критике феминизма; одна из
+    сред, из которых выросла неореакция.
+  where: [what-unites-neoreaction]
+
+- id: trad-con
+  en: Trad-con
+  ru: традкон
+  kind: translated
+  status: translator
+  decided: true
+  definition: Сокращение от traditional conservative — традиционный консерватор.
+  note: Принято — «традкон».
+  where: [what-unites-neoreaction]
+
+- id: whiteopia
+  en: Whiteopia
+  ru: уайтопия
+  kind: translated
+  status: translator
+  decided: true
+  definition: Воображаемое целиком белое национальное государство.
+  note: Принято — «уайтопия».
+  where: [what-unites-neoreaction]
+
+- id: political-formula
+  en: Political formula
+  ru: политическая формула
+  kind: translated
+  status: adjacent
+  author: Гаэтано Моска
+  definition: Идея или верование, которым правящий класс обосновывает своё право на власть.
+  where: [reactionary-unity]
+
+- id: organic-state
+  en: Organic State
+  ru: органическое Государство
+  kind: translated
+  status: translator
+  author: Юлиус Эвола
+  definition: >-
+    Иерархически упорядоченное государство, в основе которого — дифференцированные личности, а не
+    уравненные индивиды; у Эволы противопоставлено и либеральному, и тоталитарному государству.
+  where: [premises-of-neoreactionary-thought, oaks-vs-sandboxes]
+
+- id: in-group
+  en: In-group, out-group
+  ru: своя группа, чужая группа
+  kind: translated
+  status: translator
+  definition: Группа, к которой человек себя относит, и все прочие.
+  rejected: [ин-группа и аут-группа]
+  where: [oaks-vs-sandboxes]
+
+- id: orwell-newspeak
+  en: Thoughtcrime, plus-good (Newspeak)
+  ru: мыслепреступление, плюсхороший
+  kind: translated
+  status: adjacent
+  author: Джордж Оруэлл
+  definition: >-
+    Слова новояза из «1984», которыми Ланд описывает современную идеологическую цензуру. Даны по
+    русскому переводу романа.
+  where: [the-dark-enlightenment-part-2, the-dark-enlightenment-part-4]
+
+- id: fraternism
+  en: Fraternism
+  ru: фратернизм
+  kind: translated
+  status: translator
+  decided: true
+  author: Менциус Молдбаг
+  definition: >-
+    Убеждение, что все люди рождаются с одинаковым потенциалом умственного развития; у Молдбага —
+    недоказанный догмат Универсализма.
+  note: Принято — «фратернизм».
+  where: [the-dark-enlightenment-part-2]
+
+- id: white-flight
+  en: White flight
+  ru: бегство белых
+  kind: translated
+  status: adjacent
+  definition: >-
+    Массовый переезд белых жителей из городских центров в пригороды. У Ланда — дополитическая
+    форма выхода: «сплошной выход и никакого голоса».
+  where: [the-dark-enlightenment-part-4a, the-dark-enlightenment-part-4c]
+
+- id: cracker-factory
+  en: Cracker Factory
+  ru: Cracker Factory
+  kind: latin
+  status: latin
+  decided: true
+  tip: cracker — пренебрежительное прозвище белых южан-бедняков; cracker factory — ещё и «психушка»
+  author: Ник Ланд
+  definition: >-
+    Название, которое Ланд даёт навязанному правым «единству»: образу белого расиста-южанина, в
+    который Собор загоняет всякое стремление к выходу. Лозунг над воротами — «бегство — это расизм».
+  note: >-
+    Принято: оставить латиницей, игра слов объясняется в подсказке.
+  where: [the-dark-enlightenment-part-4c]
+
+- id: bionic-horizon
+  en: Bionic horizon
+  ru: бионический горизонт
+  kind: translated
+  status: translator
+  author: Ник Ланд
+  definition: >-
+    Порог окончательного слияния природы и культуры, на котором популяция становится неотличимой
+    от своей технологии: человек превращается в «технопластичное» существо, переделывающее
+    собственный геном.
+  where: [the-dark-enlightenment-part-4f]
+
+- id: demosclerosis
+  en: Demosclerosis
+  ru: демосклероз
+  kind: translated
+  status: translator
+  author: Джонатан Рауч
+  definition: >-
+    Постепенный захват экономического продукта группами особых интересов, получившими власть
+    через демократию; у Ланда — отрицательная составляющая модерна.
+  where: [the-dark-enlightenment-part-4e]
+
+- id: sssm
+  en: Standard Social Science Model (SSSM), blank slate theory
+  ru: Стандартная социально-научная модель (СССМ), «теория чистого листа»
+  kind: translated
+  status: adjacent
+  definition: >-
+    Убеждение, что всё значимое в человеке определяется культурой и воспитанием, а не
+    наследственностью; по Ланду — центральный догмат Собора.
+  where: [the-dark-enlightenment-part-4f]
+
+- id: townies
+  en: Townies
+  ru: тауни
+  kind: latin
+  status: translator
+  decided: true
+  tip: «местные» — жители университетского города, не связанные с университетом; у Молдбага — американцы «красных штатов», они же вайшьи
+  author: Менциус Молдбаг
+  definition: >-
+    Название, которым Молдбаг в «Открытом письме» заменяет прежнее «вайшьи»: племя американцев
+    «красных штатов», естественный противник брахманов. В студенческом жаргоне townie — местный
+    житель университетского города, не имеющий отношения к университету.
+  note: Принято — «тауни».
+  where: ["An Open Letter to Open-Minded Progressives, Part 1"]
+
+- id: la-wik
+  en: La Wik
+  ru: La Wik
+  kind: latin
+  status: latin
+  decided: true
+  tip: шутливое прозвище Википедии у Молдбага
+  author: Менциус Молдбаг
+  definition: >-
+    Шутливое прозвище Википедии, которым Молдбаг пользуется всякий раз, когда её цитирует.
+  note: >-
+    Оставлено латиницей до согласования. Варианты: «Ла Вик», «Вики».
+  where: ["An Open Letter to Open-Minded Progressives, Part 1"]
+
+- id: muppet-state
+  en: muppet state
+  ru: маппет-государство
+  kind: translated
+  status: translator
+  decided: true
+  tip: "игра слов с puppet state («марионеточное государство») — режим, который выглядит независимым убедительнее обычной марионетки"
+  author: Менциус Молдбаг
+  definition: >-
+    Постколониальный режим после 1945 года: с виду независимый и нередко враждебный своим
+    покровителям, на деле зависимый от них деньгами и властью. Слово образовано от puppet state
+    («марионеточное государство») и «Маппетов».
+  note: >-
+    На согласование. Варианты: «маппет-режим», «государство-маппет», оставить muppet state латиницей.
+  where: ["An Open Letter to Open-Minded Progressives, Part 2"]
+
+- id: tranzi
+  en: tranzi
+  ru: транзи
+  kind: translated
+  status: translator
+  decided: true
+  tip: сокращение от transnational progressive — транснациональный бюрократ
+  definition: >-
+    Жаргонное сокращение от transnational progressive («транснациональный прогрессист»):
+    сотрудник международных организаций и НКО, транснациональный бюрократ.
+  note: Принято — «транзи».
+  where: ["An Open Letter to Open-Minded Progressives, Part 2"]
+
+- id: w-force
+  en: W-force
+  ru: W-сила
+  kind: translated
+  status: translator
+  tip: "W — от Whig: загадочная сила, которая веками сдвигает политику влево"
+  author: Менциус Молдбаг
+  definition: >-
+    Условное название, которое Молдбаг даёт силе, из-за которой в западной истории последних
+    столетий реакционеры обычно проигрывают, а прогрессисты выигрывают. W — от Whig («виг»).
+    Докинз называет то же явление Zeitgeist, богословы — Провидением, марксисты — диалектическим
+    материализмом.
+  where: ["An Open Letter to Open-Minded Progressives, Part 3"]
+
+- id: johnson-hypothesis
+  en: Dr. Johnson's hypothesis
+  ru: гипотеза доктора Джонсона
+  kind: translated
+  status: translator
+  tip: "по остроте Сэмюэла Джонсона «первым вигом был Дьявол»"
+  author: Менциус Молдбаг
+  definition: >-
+    Положение, названное по остроте Сэмюэла Джонсона «первым вигом был Дьявол»: все принципы
+    вигов, то есть прогрессистов, даже самые строгие и благородные, согласуются с целью захвата
+    власти.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: society-types
+  en: type 1, type 2, type 3 society; loyal society, consensus society, open society
+  ru: общество типа 1, 2, 3; лояльное общество, общество консенсуса, открытое общество
+  kind: translated
+  status: translator
+  tip: "классификация Молдбага по отношению между мнением и властью: тип 1 — лояльное, тип 2 — консенсуса, тип 3 — открытое"
+  author: Менциус Молдбаг
+  definition: >-
+    Три типа цивилизованных обществ по отношению между мнением и властью. Тип 1, лояльное
+    общество: мысли координирует государство. Тип 2, общество консенсуса: печать и университеты
+    управляют государством, координация спонтанна. Тип 3, открытое общество (термин Карла
+    Поппера): мысли состязаются по сходству с реальностью.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: synopsis
+  en: Synopsis; synoptic
+  ru: Синопсис; синоптический
+  kind: translated
+  status: translator
+  tip: "единая официальная картина мира; с прописной — общепринятая картина мира Запада после 1945 года, которую производит Собор"
+  author: Менциус Молдбаг
+  definition: >-
+    Синопсис — единый взгляд на мир, одна официальная история, которой держатся информационные
+    органы общества. С прописной буквы — общепринятый («мейнстримный») синопсис Запада после
+    1945 года; совокупность институтов, которые его производят и распространяют, Молдбаг
+    называет Собором.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: spontaneous-coordination
+  en: spontaneous coordination
+  ru: спонтанная координация
+  kind: translated
+  status: translator
+  tip: "согласованность мнений без координирующего центра — «Gleichschaltung без Геббельса»"
+  author: Менциус Молдбаг
+  definition: >-
+    Отличительное явление общества типа 2: официальная информационная система выдаёт единый
+    Синопсис, не подчиняясь никакой центральной власти или институту.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: power-distortion
+  en: coercive power distortion, attractive power distortion
+  ru: принудительное искажение властью, искажение притяжением власти
+  kind: translated
+  status: translator
+  decided: true
+  tip: "искажение ландшафта идей властью: в типе 1 государство принуждает, в типе 2 идеи отбираются по пригодности служить знаменем коалиции"
+  author: Менциус Молдбаг
+  definition: >-
+    Патологии обществ типа 1 и типа 2. В первом случае государство искусственно продвигает
+    одни идеи и подавляет другие. Во втором принуждения нет, но идеи отбираются по способности
+    служить знаменем, вокруг которого организуется борющаяся за власть коалиция.
+  note: Принято — «искажение притяжением власти».
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: counter-ultra-american
+  en: counter-American, ultra-American
+  ru: контрамериканский, ультраамериканский; контрамериканизм, ультраамериканизм
+  kind: translated
+  status: translator
+  tip: "два вида антиамериканизма: контрамериканский отвергает американскую политическую теорию, ультраамериканский упрекает Америку в том, что она ей не соответствует"
+  author: Менциус Молдбаг
+  definition: >-
+    Две половины, на которые Молдбаг расщепляет слово «антиамериканский». Контрамериканизм
+    сопротивляется американской политической теории (британская неприязнь XIX века).
+    Ультраамериканизм принимает её настолько полно, что упрекает Америку в отступлении от
+    собственных принципов (неприязнь 1960-х годов и позднее).
+  where: ["An Open Letter to Open-Minded Progressives, Part 5"]
+
+- id: antimilitarism
+  en: antimilitarism
+  ru: антимилитаризм
+  kind: translated
+  status: translator
+  tip: "у Молдбага — тенденция виговской политики, которая помогает повстанцам, противодействуя их военным противникам"
+  author: Менциус Молдбаг
+  definition: >-
+    Тенденция в виговской (прогрессистской) политике, которая помогает «вооружённой борьбе»,
+    противодействуя её противникам: военной некомпетентностью, капитуляцией гражданских властей
+    или изменением правил войны. Вместе с повстанческим насилием образует петлю обратной связи.
+  where: ["An Open Letter to Open-Minded Progressives, Part 5"]
+
+- id: sovereign-corporation
+  en: sovereign corporation
+  ru: суверенная корпорация
+  kind: translated
+  status: translator
+  tip: "определение государства у Молдбага: корпорация, над властью которой на её территории нет высшей власти"
+  author: Менциус Молдбаг
+  definition: >-
+    Определение правительства у Молдбага. Оно суверенно, потому что его контроль над территорией
+    не подчинён никакой высшей власти, и оно корпорация, потому что обладает единой
+    институциональной идентичностью.
+  where: ["An Open Letter to Open-Minded Progressives, Part 6"]
+
+- id: cdcc
+  en: cryptographic decision and command chain (CDCC)
+  ru: криптографическая цепь принятия решений и командования (CDCC)
+  kind: translated
+  status: translator
+  decided: true
+  tip: "у Молдбага — сквозная криптографическая защита суверенных решений и приказов: оружие не работает без кода"
+  author: Менциус Молдбаг
+  definition: >-
+    Механизм, на котором у Молдбага держится защищённость неокамералистского государства: цепь
+    принятия решений и командования от контролёров до последней единицы оружия защищена
+    криптографией военного уровня, так что оружие нелояльных частей не действует.
+  note: >-
+    На согласование. Аббревиатура оставлена латиницей; вариант — «криптографическая цепочка
+    решений и команд».
+  where: ["An Open Letter to Open-Minded Progressives, Part 6"]
+
+- id: unprincipled-exception
+  en: unprincipled exception
+  ru: беспринципное исключение
+  kind: translated
+  status: translator
+  tip: "термин Ларри Остера: мера, нарушающая принцип, которого держится тот, кто её проводит, но не признаваемая таким нарушением"
+  author: Ларри Остер
+  definition: >-
+    Термин Ларри Остера, которым пользуется Молдбаг: мера, которая нарушает некий абсолютный
+    этический принцип самого проводящего её, но открыто таким нарушением не признаётся.
+    Пример Молдбага — различие «американцев» и «мексиканцев» по месту рождения при осуждении
+    расизма.
+  where: ["An Open Letter to Open-Minded Progressives, Part 7"]
+
+- id: guided-popular-sovereignty
+  en: guided popular sovereignty
+  ru: управляемый народный суверенитет
+  kind: translated
+  status: translator
+  tip: "у Молдбага — устройство современного режима: народное мнение непогрешимо, когда соглашается с Собором, а когда сопротивляется — нуждается в просвещении"
+  author: Менциус Молдбаг
+  definition: >-
+    Название, которое Молдбаг даёт политической формуле современного режима: когда народное мнение
+    и Собор согласны, их общее суждение считается непогрешимым, а когда публика упорствует —
+    требуется дополнительное просвещение.
+  where: ["An Open Letter to Open-Minded Progressives, Part 8"]
+
+- id: atheocracy
+  en: atheocracy; progressive atheocracy
+  ru: атеократия; прогрессистская атеократия
+  kind: translated
+  status: translator
+  tip: "у Молдбага — правление, основанное на официальной «арелигии» (прогрессивизме), по аналогии с теократией"
+  author: Менциус Молдбаг
+  definition: >-
+    Система правления, основанная на официальной «арелигии» (традиции без бога) — прогрессивизме,
+    поддерживаемой и распространяемой Собором.
+  where: ["An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: hnu
+  en: human neurological uniformity (HNU)
+  ru: неврологическое единообразие человека (НЕЧ)
+  kind: translated
+  status: translator
+  tip: "у Молдбага — догмат Собора о статистическом единообразии человеческого мозга во всех живущих популяциях"
+  author: Менциус Молдбаг
+  definition: >-
+    Убеждение в статистическом единообразии человеческого мозга во всех ныне живущих популяциях;
+    по Молдбагу — центральный догмат Собора, унаследованный от квакерского учения о «внутреннем
+    свете».
+  where: ["An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: sovereign-bankruptcy
+  en: sovereign bankruptcy
+  ru: суверенное банкротство
+  kind: translated
+  status: translator
+  tip: "у Молдбага — модель реставрации как корпоративного банкротства суверенного государства с реструктуризацией"
+  author: Менциус Молдбаг
+  definition: >-
+    Модель реставрации у Молдбага: поскольку государство есть суверенная корпорация, его
+    финансовое, моральное и интеллектуальное банкротство преодолевается по правилам корпоративной
+    реструктуризации с временной передачей всей полноты власти Управляющему (Receiver).
+  where: ["An Open Letter to Open-Minded Progressives, Part 10"]
+
+- id: nomos
+  en: nomos; pronomian, antinomian; pronomism, antinomianism
+  ru: номос; прономист, антиномист; прономизм, антиномизм
+  kind: translated
+  status: translator
+  tip: "у Молдбага — естественная структура формальных обещаний, собственности и защиты; прономизм (правые) поддерживает номос, антиномизм (левые) разрушает его"
+  author: Менциус Молдбаг
+  definition: >-
+    Номос — естественная структура формальных обещаний, соглашений, собственности и иерархии защиты,
+    вокруг которой люди выстраивают свою жизнь. Прономист (сторонник правого принципа) поддерживает
+    номос; антиномист (сторонник левого принципа) стремится подорвать или разрушить его.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: unauthority
+  en: unauthority; undomain
+  ru: самовластие; вотчина
+  kind: translated
+  status: translator
+  tip: "у Молдбага — верхний уровень иерархии защиты, над которым нет защитника; вотчина — его исключительное земельное владение"
+  author: Менциус Молдбаг
+  definition: >-
+    Самовластие — единица на верхнем уровне иерархии защиты, у которой нет защитника, кроме
+    себя самой; в земных понятиях — суверен. Вотчина — участок земли, над которым самовластие
+    сохраняет исключительный контроль. Английское unauthority образовано от authority с отрицанием.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: iron-mouse
+  en: Iron Mouse
+  ru: Железная Мышь
+  kind: translated
+  status: translator
+  tip: "в мысленном эксперименте Молдбага — оружие урплатских джедаев, которым можно навсегда решить спор М и К"
+  author: Менциус Молдбаг
+  definition: >-
+    Оружие урплатских джедаев из мысленного эксперимента Молдбага о планете Урплат; владеть им
+    могут только рассказчик и читатель вместе, и оно позволяет навсегда покончить с конфликтом
+    принципов М и К.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: jeunesse-doree
+  en: jeunesse dorée
+  ru: jeunesse dorée
+  kind: latin
+  status: latin
+  tip: «золотая молодёжь»; у Молдбага — молодые люди, занятые в некоммерческих организациях
+  definition: Золотая молодёжь; в тексте оставлено по-французски.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: rassenkunde
+  en: Rassenkunde
+  ru: расология
+  kind: translated
+  status: adjacent
+  tip: «наука о расах» — нацистская псевдодисциплина; у Молдбага — сравнение с изучением евреев
+  definition: >-
+    Нацистская псевдонаучная дисциплина «наука о расах». У Молдбага — сравнение с тем, как иные
+    учёные изучают объект своей неприязни.
+  where: ["An Open Letter to Open-Minded Progressives, Part 12"]
+
+- id: no-foreign-policy
+  en: no foreign policy
+  ru: никакой внешней политики
+  kind: translated
+  status: translator
+  tip: "у Молдбага — требование полного прекращения международных отношений, гарантий безопасности, помощи и массовой иммиграции"
+  author: Менциус Молдбаг
+  definition: >-
+    Лозунг Молдбага: полное прекращение международных отношений, гарантий безопасности, иностранной
+    помощи и массовой иммиграции с возвратом к нейтралитету XIX века.
+  where: ["An Open Letter to Open-Minded Progressives, Part 14"]
+
+- id: no-racial-policy
+  en: no racial policy
+  ru: никакой расовой политики
+  kind: translated
+  status: translator
+  tip: "у Молдбага — требование, чтобы правительство вовсе не обращало внимания на расу"
+  author: Менциус Молдбаг
+  definition: Требование, чтобы правительство не принимало во внимание расу ни в каком вопросе.
+  where: ["An Open Letter to Open-Minded Progressives, Part 14"]
+
+- id: separation-of-education-and-state
+  en: separation of education and state
+  ru: отделение образования от государства
+  kind: translated
+  status: translator
+  tip: "у Молдбага — распространение принципа отделения церкви от государства на школы, университеты и печать"
+  author: Менциус Молдбаг
+  definition: >-
+    Распространение принципа отделения церкви от государства на все формы наставления — школы,
+    университеты и печать: государство не должно программировать своих граждан.
+  where: ["An Open Letter to Open-Minded Progressives, Part 9", "An Open Letter to Open-Minded Progressives, Part 14"]

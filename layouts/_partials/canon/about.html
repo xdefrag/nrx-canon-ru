@@ -1,0 +1,14 @@
+{{- /* Карточка «О тексте». Контекст: dict "page" "me" "idx" */ -}}
+{{- $me := .me -}}{{- $page := .page -}}{{- $idx := .idx -}}
+{{- if $me -}}
+<dl class="canon-about">
+  <dt>Автор</dt><dd>{{ $me.author }}{{ if ne $me.author $me.author_en }} <span class="canon-en" lang="en">({{ $me.author_en }})</span>{{ end }}</dd>
+  {{- $date := $me.date_ru -}}
+  {{- if not $page.Date.IsZero -}}{{- $date = $page.Date | time.Format "2 January 2006" -}}{{- end -}}
+  {{- with $date }}<dt>Дата</dt><dd>{{ . }}</dd>{{ end }}
+  <dt>Оригинал</dt><dd><i lang="en">{{ $me.title_en }}</i></dd>
+  {{- with $me.url }}<dt>Источник</dt><dd><a href="{{ . }}" rel="noreferrer">{{ (urls.Parse .).Host | strings.TrimPrefix "www." }}</a></dd>{{ end }}
+  <dt>Раздел</dt><dd>{{ $me.section }} <span class="canon-en" lang="en">({{ $me.section_en }})</span></dd>
+  {{- with $me.parent -}}{{- with index $idx.pages . }}<dt>Цикл</dt><dd><a href="{{ .RelPermalink }}">{{ .Title }}</a></dd>{{ end -}}{{- end }}
+</dl>
+{{- end -}}

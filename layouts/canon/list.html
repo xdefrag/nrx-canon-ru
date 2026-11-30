@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{- $idx := partialCached "canon/index" site -}}
+<article class="markdown book-article">
+  <h1>{{ .Title }}</h1>
+  {{- if .Params.canon -}}
+    {{- /* страница цикла: карточка, вступление и список частей */ -}}
+    {{- $me := index $idx.by .Params.canon -}}
+    {{ partial "canon/about" (dict "page" . "me" $me "idx" $idx) }}
+    {{ .Content }}
+    {{- $parts := where $idx.order "parent" .Params.canon -}}
+    <ul class="canon-toc">
+      {{- range $p := $parts }}
+      <li>{{ partial "canon/link" (dict "idx" $idx "item" $p) }}{{ if index $idx.pages $p.slug }} <span class="canon-en" lang="en">{{ $p.title_en }}</span>{{ end }}</li>
+      {{- end }}
+    </ul>
+  {{- else -}}
+    {{ .Content }}
+    {{ partial "canon/toc" (dict "section" .Params.section_en) }}
+  {{- end -}}
+</article>
+{{ end }}

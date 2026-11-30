@@ -1,0 +1,31 @@
+{{- /* Ссылки вида [Собора](term:cathedral) — термины глоссария: подсказка с оригиналом
+       и переход к статье. Всё остальное — как в теме hugo-book. */ -}}
+{{- if strings.HasPrefix .Destination "term:" -}}
+  {{- $id := strings.TrimPrefix "term:" .Destination -}}
+  {{- $g := index (where hugo.Data.glossary "id" $id) 0 -}}
+  {{- if not $g -}}
+    {{- errorf "Неизвестный термин %q на странице %s" $id .Page.File.Path -}}
+  {{- else -}}
+    {{- $tip := $g.en -}}
+    {{- if eq $g.kind "latin" -}}{{- $tip = $g.tip -}}{{- else if $g.tip -}}{{- $tip = printf "%s — %s" $g.en $g.tip -}}{{- end -}}
+    <a class="term" data-term="{{ $id }}" data-tip="{{ $tip }}" href="{{ (site.GetPage "/glossary").RelPermalink }}#{{ $id }}">{{ .Text | safeHTML }}</a>
+  {{- end -}}
+{{- else -}}
+  {{- $destination := .Destination -}}
+  {{- if .Page.Param "BookPageLinks" | default false -}}
+  {{- with .Page.GetPage $destination -}}
+    {{- $.Page.Store.Add "bookLinks" (slice .Page) -}}
+    {{-  .Page.Store.Add "bookBacklinks" (slice $.Page) -}}
+  {{- end -}}
+  {{- end -}}
+  {{- if .Page.Site.Params.BookPortableLinks -}}
+    {{- $destination = partial "docs/links/portable-link" . -}}
+  {{- else -}}
+    {{- /* ссылки на .md-файлы между страницами */ -}}
+    {{- if and (not (urls.Parse $destination).IsAbs) (strings.HasSuffix $destination ".md") -}}
+      {{- with .Page.GetPage (strings.TrimSuffix ".md" $destination) -}}{{- $destination = .RelPermalink -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  <a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- end -}}
+{{- /**/ -}}

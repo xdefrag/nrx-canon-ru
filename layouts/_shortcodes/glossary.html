@@ -1,0 +1,37 @@
+{{- /* {{< glossary "entries" >}} — статьи глоссария из data/glossary.yaml */ -}}
+{{- $idx := partialCached "canon/index" site -}}
+{{- $entries := sort hugo.Data.glossary "en" -}}
+
+{{- range $g := $entries }}
+<section class="gl-entry">
+  <h3 id="{{ $g.id }}"><span lang="en">{{ $g.en }}</span> — <span class="gl-ru">{{ $g.ru }}</span></h3>
+  <p>{{ $g.definition }}</p>
+  <dl>
+    {{- with $g.author }}<dt>Происхождение</dt><dd>{{ . }}</dd>{{ end }}
+    {{- with $g.tip }}<dt>Подсказка</dt><dd>{{ . }}</dd>{{ end }}
+    {{- with $g.source }}<dt>Источник</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
+    {{- $slugs := slice -}}
+    {{- range $g.where }}{{ $slugs = $slugs | append . }}{{ end -}}
+    {{- $needle := printf "(term:%s)" $g.id -}}
+    {{- range $slug, $pg := $idx.pages -}}
+      {{- if in $pg.RawContent $needle }}{{ $slugs = $slugs | append $slug }}{{ end -}}
+    {{- end -}}
+    {{- $slugs = $slugs | uniq -}}
+    {{- with $slugs }}
+    <dt>Где встречается</dt>
+    <dd>
+      {{- range $i, $w := . -}}
+        {{- if $i }}; {{ end -}}
+        {{- $it := index $idx.by $w -}}
+        {{- if $it -}}
+          {{- $pg := index $idx.pages $w -}}
+          {{- if $pg -}}
+            <a href="{{ $pg.RelPermalink }}">{{ with $it.parent }}{{ with index $idx.pages . }}{{ .Title }}. {{ end }}{{ end }}{{ $pg.Title }}</a>
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    </dd>
+    {{- end }}
+  </dl>
+</section>
+{{- end -}}

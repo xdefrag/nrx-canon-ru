@@ -1,0 +1,8 @@
+{{- /* Ссылка на текст сборника или его оригинальное название, если перевода ещё нет.
+       Контекст: dict "idx" индекс "item" запись из order */ -}}
+{{- $page := index .idx.pages .item.slug -}}
+{{- if $page -}}
+<a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>
+{{- else -}}
+<span class="canon-missing" lang="en" title="Ещё не переведено">{{ .item.title_en }}</span>
+{{- end -}}

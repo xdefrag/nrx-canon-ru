@@ -1,0 +1,18 @@
+{{ define "main" }}
+{{- $idx := partialCached "canon/index" site -}}
+{{- $me := index $idx.by (.Params.canon | default "-") -}}
+<article class="markdown book-article">
+  <h1>
+    {{- with $me -}}{{- with .parent -}}{{- with index $idx.pages . -}}{{ .Title }}. {{ end -}}{{- end -}}{{- end -}}
+    {{- .Title -}}
+  </h1>
+  {{ partial "canon/about" (dict "page" . "me" $me "idx" $idx) }}
+  {{- with .Params.image }}
+  <p class="canon-lead-img"><img src="{{ . | relURL }}" alt="{{ $.Params.image_alt }}"></p>
+  {{- end }}
+  {{ .Content }}
+  {{- with .Params.quotes_note }}
+  <aside class="canon-quotes"><strong>О цитатах.</strong> {{ . }}</aside>
+  {{- end }}
+</article>
+{{ end }}

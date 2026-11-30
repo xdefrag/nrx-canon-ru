@@ -1,0 +1,199 @@
+/*
+  Everforest (sainnhe/everforest, средний контраст) — светлая и тёмная схемы для hugo-book,
+  плюс оформление элементов перевода: карточка «О тексте», навигация, термины, глоссарий.
+  Схема подключается в hugo.toml: BookTheme = 'everforest-auto' | 'everforest-light' | 'everforest-dark'.
+*/
+
+:root[data-theme="everforest-light"],
+:root[data-theme="everforest-auto"] {
+  --body-background: #fdf6e3;      /* bg0 */
+  --body-font-color: #5c6a72;      /* fg */
+
+  --color-link: #3a94c5;           /* blue */
+  --color-visited-link: #df69ba;   /* purple */
+
+  --gray-100: #f4f0d9;             /* bg1 */
+  --gray-200: #e6e2cc;             /* bg3 */
+  --gray-500: #939f91;             /* grey1 */
+
+  --color-accent-default:   #829181; /* grey2 */
+  --color-accent-note:      #3a94c5; /* blue */
+  --color-accent-tip:       #8da101; /* green */
+  --color-accent-important: #df69ba; /* purple */
+  --color-accent-warning:   #f57d26; /* orange */
+  --color-accent-caution:   #f85552; /* red */
+
+  --canon-missing: #f85552;        /* red */
+  --canon-heading: #8da101;        /* green */
+  --canon-accent: #35a77c;         /* aqua */
+  --canon-quote-bg: #f0f1d2;       /* bg_green */
+  --canon-tip-bg: #5c6a72;
+  --canon-tip-fg: #fdf6e3;
+}
+
+:root[data-theme="everforest-dark"] {
+  --body-background: #2d353b;      /* bg0 */
+  --body-font-color: #d3c6aa;      /* fg */
+  --icon-filter: brightness(0) invert(1);
+
+  --color-link: #7fbbb3;           /* blue */
+  --color-visited-link: #d699b6;   /* purple */
+
+  --gray-100: #343f44;             /* bg1 */
+  --gray-200: #475258;             /* bg3 */
+  --gray-500: #859289;             /* grey1 */
+
+  --color-accent-default:   #9da9a0;
+  --color-accent-note:      #7fbbb3;
+  --color-accent-tip:       #a7c080;
+  --color-accent-important: #d699b6;
+  --color-accent-warning:   #e69875;
+  --color-accent-caution:   #e67e80;
+
+  --canon-missing: #e67e80;
+  --canon-heading: #a7c080;
+  --canon-accent: #83c092;
+  --canon-quote-bg: #343f44;
+  --canon-tip-bg: #d3c6aa;
+  --canon-tip-fg: #2d353b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="everforest-auto"] {
+    --body-background: #2d353b;
+    --body-font-color: #d3c6aa;
+    --icon-filter: brightness(0) invert(1);
+
+    --color-link: #7fbbb3;
+    --color-visited-link: #d699b6;
+
+    --gray-100: #343f44;
+    --gray-200: #475258;
+    --gray-500: #859289;
+
+    --color-accent-default:   #9da9a0;
+    --color-accent-note:      #7fbbb3;
+    --color-accent-tip:       #a7c080;
+    --color-accent-important: #d699b6;
+    --color-accent-warning:   #e69875;
+    --color-accent-caution:   #e67e80;
+
+    --canon-missing: #e67e80;
+    --canon-heading: #a7c080;
+    --canon-accent: #83c092;
+    --canon-quote-bg: #343f44;
+    --canon-tip-bg: #d3c6aa;
+    --canon-tip-fg: #2d353b;
+  }
+}
+
+/* Текст */
+.book-article { line-height: 1.7; }
+.book-article h1 { text-wrap: balance; line-height: 1.25; margin-bottom: 0.6rem; }
+.book-article h1, .book-article h2, .book-article h3 { color: var(--canon-heading); }
+.markdown blockquote {
+  border-inline-start: 3px solid var(--canon-accent);
+  background: var(--canon-quote-bg);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+}
+.book-brand a { color: var(--canon-heading); }
+
+/* Ещё не переведённые тексты */
+.canon-missing { color: var(--canon-missing); }
+.canon-en { color: var(--gray-500); font-style: italic; font-size: var(--font-size-smaller); }
+.canon-by, .canon-note { color: var(--gray-500); font-size: var(--font-size-smaller); }
+
+/* Карточка «О тексте» */
+.canon-about {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.15rem 1rem;
+  margin: 0 0 1.5rem;
+  padding: 0.7rem 1rem;
+  background: var(--gray-100);
+  border-inline-start: 3px solid var(--canon-heading);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+  font-size: var(--font-size-smaller);
+}
+.markdown dl.canon-about dt { color: var(--gray-500); font-weight: normal; margin: 0; padding: 0; }
+.markdown dl.canon-about dd { margin: 0; padding: 0; overflow-wrap: anywhere; }
+.canon-lead-img img { background: #fff; padding: 0.5rem; border-radius: var(--border-radius); max-width: min(100%, 22rem); }
+
+/* Навигация: назад / оглавление / вперёд */
+.canon-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 1rem;
+  align-items: start;
+  padding: 0.6rem 0;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--gray-200);
+  font-size: var(--font-size-smaller);
+}
+.book-footer .canon-nav { border-bottom: 0; border-top: 1px solid var(--gray-200); margin: 1rem 0 0; }
+.canon-nav small { display: block; color: var(--gray-500); font-size: var(--font-size-smallest); }
+.canon-nav-mid { text-align: center; white-space: nowrap; padding-top: 0.55rem; }
+.canon-nav-next { text-align: end; }
+@media (max-width: 40rem) {
+  .canon-nav { grid-template-columns: 1fr; gap: 0.5rem; }
+  .canon-nav-mid, .canon-nav-next { text-align: start; padding-top: 0; }
+}
+
+/* Термины глоссария */
+a.term { position: relative; cursor: help; text-decoration: none; border-bottom: 1px dotted currentColor; }
+a.term:visited { color: var(--color-link); }
+a.term.term-repeat, a.term.term-repeat:visited { color: inherit; border-bottom-color: var(--gray-500); }
+a.term:hover::after, a.term:focus-visible::after {
+  content: attr(data-tip);
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: calc(100% + 4px);
+  z-index: 10;
+  width: max-content;
+  max-width: 20rem;
+  padding: 0.3rem 0.6rem;
+  background: var(--canon-tip-bg);
+  color: var(--canon-tip-fg);
+  border-radius: var(--border-radius);
+  font-size: var(--font-size-smaller);
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1.35;
+  white-space: normal;
+  pointer-events: none;
+}
+
+/* Оглавление сборника */
+.canon-status { padding: 0.6rem 1rem; background: var(--gray-100); border-radius: var(--border-radius); font-size: var(--font-size-smaller); }
+.markdown ul.canon-toc { list-style: none; padding-inline-start: 0; }
+.markdown ul.canon-toc > li { padding: 0.3rem 0; border-bottom: 1px solid var(--gray-200); }
+.markdown ul.canon-toc ul { list-style: none; padding-inline-start: 1.25rem; margin: 0.2rem 0; font-size: var(--font-size-smaller); }
+.canon-quotes { margin-top: 2rem; padding-top: 0.8rem; border-top: 1px solid var(--gray-200); color: var(--gray-500); font-size: var(--font-size-smaller); }
+
+/* Глоссарий */
+.gl-badge { display: inline-block; padding: 0 0.45rem; border: 1px solid var(--gray-500); border-radius: var(--border-radius); color: var(--gray-500); font-size: var(--font-size-smallest); white-space: nowrap; }
+.gl-badge.gl-review { color: var(--canon-missing); border-color: var(--canon-missing); }
+.gl-badge.gl-decided { color: var(--canon-accent); border-color: var(--canon-accent); }
+.markdown ul.gl-legend { list-style: none; padding-inline-start: 0; font-size: var(--font-size-smaller); }
+.markdown table.gl-table { font-size: var(--font-size-smaller); }
+.gl-entry { padding-bottom: 0.8rem; border-bottom: 1px solid var(--gray-200); }
+.gl-entry h3 { scroll-margin-top: 1rem; margin-bottom: 0.2rem; }
+.gl-entry h3 .gl-ru { color: var(--body-font-color); }
+.gl-entry h3:target { background: var(--canon-quote-bg); }
+.gl-entry dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 1rem; font-size: var(--font-size-smaller); }
+.markdown .gl-entry dt { color: var(--gray-500); font-weight: normal; margin: 0; padding: 0; }
+.markdown .gl-entry dd { margin: 0; padding: 0; }
+@media (max-width: 40rem) { .gl-entry dl { grid-template-columns: 1fr; } }
+
+/* Переключатель темы в меню */
+.canon-theme { margin-top: 1.5rem; }
+.canon-theme button {
+  font: inherit;
+  font-size: var(--font-size-smaller);
+  color: var(--body-font-color);
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--border-radius);
+  padding: 0.25rem 0.6rem;
+  cursor: pointer;
+}

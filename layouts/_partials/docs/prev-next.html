@@ -1,0 +1,28 @@
+{{- /* Заменяет одноимённый partial темы: «назад / оглавление / вперёд» в порядке книги. */ -}}
+{{- with .Params.canon -}}
+  {{- $idx := partialCached "canon/index" site -}}
+  {{- $me := index $idx.by . -}}
+  {{- if $me -}}
+  {{- $i := $me.i -}}
+  <nav class="canon-nav" aria-label="Навигация по сборнику">
+    <div class="canon-nav-prev">
+      {{- if gt $i 0 -}}
+        {{- $it := index $idx.order (sub $i 1) -}}
+        <small>← Назад</small>
+        {{ partial "canon/link" (dict "idx" $idx "item" $it) }}
+      {{- end -}}
+    </div>
+    <div class="canon-nav-mid">
+      <a href="{{ site.Home.RelPermalink }}">Оглавление</a>
+      {{- with $me.parent -}}{{- with index $idx.pages . }} · <a href="{{ .RelPermalink }}">Части цикла</a>{{ end -}}{{- end -}}
+    </div>
+    <div class="canon-nav-next">
+      {{- if lt (add $i 1) (len $idx.order) -}}
+        {{- $it := index $idx.order (add $i 1) -}}
+        <small>Вперёд →</small>
+        {{ partial "canon/link" (dict "idx" $idx "item" $it) }}
+      {{- end -}}
+    </div>
+  </nav>
+  {{- end -}}
+{{- end -}}

@@ -1,0 +1,25 @@
+{{- /* Индекс сборника: порядок страниц, поиск по slug, соответствие slug -> страница Hugo.
+       Вызывать как partialCached "canon/index" site */ -}}
+{{- $names := hugo.Data.names -}}
+{{- $order := slice -}}
+{{- range $s := hugo.Data.canon -}}
+  {{- $section := index $names.sections $s.title_en | default $s.title_en -}}
+  {{- range $e := $s.essays -}}
+    {{- $author := index $names.authors $e.author | default $e.author -}}
+    {{- $base := dict "section_en" $s.title_en "section" $section "author" $author "author_en" $e.author "date_ru" $e.date_ru "url" $e.url -}}
+    {{- $kind := cond (gt (len $e.parts) 0) "hub" "essay" -}}
+    {{- $order = $order | append (merge $base (dict "slug" $e.slug "title_en" $e.title_en "kind" $kind "parent" "")) -}}
+    {{- range $p := $e.parts -}}
+      {{- $order = $order | append (merge $base (dict "slug" $p.slug "title_en" $p.title_en "kind" "part" "parent" $e.slug)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $by := dict -}}
+{{- range $i, $it := $order -}}
+  {{- $by = merge $by (dict $it.slug (merge $it (dict "i" $i))) -}}
+{{- end -}}
+{{- $pages := dict -}}
+{{- range $pg := site.Pages -}}
+  {{- with $pg.Params.canon -}}{{- $pages = merge $pages (dict . $pg) -}}{{- end -}}
+{{- end -}}
+{{- return (dict "order" $order "by" $by "pages" $pages) -}}

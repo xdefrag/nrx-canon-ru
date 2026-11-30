@@ -1,0 +1,26 @@
+<script>
+(function () {
+  /* Повторные вхождения термина на странице показываются приглушённо, первое — как ссылка */
+  var seen = {};
+  document.querySelectorAll(".book-article a.term").forEach(function (a) {
+    var id = a.dataset.term;
+    if (seen[id]) a.classList.add("term-repeat");
+    seen[id] = true;
+  });
+
+  /* Переключатель темы Everforest: как в системе → светлая → тёмная */
+  var root = document.documentElement;
+  var btn = document.getElementById("canon-theme-btn");
+  var names = { auto: "как в системе", light: "светлая", dark: "тёмная" };
+  var order = ["auto", "light", "dark"];
+  function current() { return (root.dataset.theme || "everforest-auto").replace("everforest-", ""); }
+  function label() { if (btn) btn.textContent = "Тема: " + names[current()]; }
+  label();
+  if (btn) btn.addEventListener("click", function () {
+    var next = order[(order.indexOf(current()) + 1) % order.length];
+    root.dataset.theme = "everforest-" + next;
+    try { localStorage.setItem("canon-theme", next); } catch (e) {}
+    label();
+  });
+})();
+</script>

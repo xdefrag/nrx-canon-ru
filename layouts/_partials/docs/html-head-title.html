@@ -1,0 +1,35 @@
+{{- /*
+  Заголовок вкладки: для текстов сборника к названию страницы добавляются
+  предыдущие уровни дерева — цикл и раздел. Например:
+  «Тёмное Просвещение. Часть 1… • Основные труды • Неореакционный канон».
+*/ -}}
+{{- $title := partial "docs/title" . -}}
+{{- $ancestors := slice -}}
+
+{{- if .IsHome -}}
+  {{- $title = .Site.Title -}}
+{{- else if .Params.canon -}}
+  {{- $idx := partialCached "canon/index" site -}}
+  {{- $me := index $idx.by (.Params.canon | default "-") -}}
+  {{- with $me -}}
+    {{- with .parent -}}
+      {{- with index $idx.pages . -}}
+        {{- $title = printf "%s. %s" .Title $title -}}
+      {{- end -}}
+    {{- end -}}
+    {{- with .section -}}
+      {{- $ancestors = $ancestors | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $parts := slice $title -}}
+{{- range $ancestors -}}
+  {{- if and . (ne . (index $parts (sub (len $parts) 1))) -}}
+    {{- $parts = $parts | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- if ne .Site.Title (index $parts (sub (len $parts) 1)) -}}
+  {{- $parts = $parts | append .Site.Title -}}
+{{- end -}}
+{{- delimit $parts " • " -}}

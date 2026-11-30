@@ -6,7 +6,7 @@ params:
   canon: what-is-neoreaction-ideology-social-historical-evolution
 ---
 
-*Высокая теория неореакции*
+*Высокая теория [неореакции](term:neoreaction)*
 
 ![Обложка книги «What is Neoreaction»](/images/pdf/p368-765.jpg)
 

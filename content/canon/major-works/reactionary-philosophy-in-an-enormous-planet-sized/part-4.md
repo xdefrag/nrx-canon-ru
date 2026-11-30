@@ -33,7 +33,7 @@ params:
 
 ![Зарегистрированные преступления на 100 000 человек](/images/pdf/p333-691.jpg)
 
-*(зарегистрированные преступления на 100 000 человек, [источник](http://slatestarcodex.com/2013/03/03/reactionary-philosophy-in-an-enormous-planet-sized-nutshell/from%20http://www.significancemagazine.org/details/webexclusive/2518651/Crimes-of-the-century-Recorded-crime.html))*
+*(зарегистрированные преступления на 100 000 человек, [источник](https://web.archive.org/web/20141008082403/http://www.significancemagazine.org/details/webexclusive/2518651/Crimes-of-the-century-Recorded-crime.html))*
 
 Если это правда, то она правда вопреки технологиям. Если уровень преступности и в самом деле вырос в… ну, похоже, по меньшей мере в 100 раз… то это так, даже несмотря на то, что страна в целом стала неизмеримо богаче, даже несмотря на то, что теперь есть камеры наблюдения, тесты ДНК, полицейские базы данных, — чёрт, да в 1876 году ещё и дактилоскопию не изобрели.
 

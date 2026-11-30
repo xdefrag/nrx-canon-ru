@@ -71,4 +71,4 @@ params:
 DE NOBIS FABULA NARRATUR
 
 **Оригинальная публикация:**
-<http://iamlegionnaire.wordpress.com/2014/01/21/the-path-to-legionnaire-the-power-of-myth/>
+<https://web.archive.org/web/20140126070232/http://iamlegionnaire.wordpress.com:80/2014/01/21/the-path-to-legionnaire-the-power-of-myth/>

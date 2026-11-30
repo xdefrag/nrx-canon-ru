@@ -37,4 +37,4 @@ params:
 ДОБАВЛЕНО: дисгеническая погибель от Джима и Nydwracu.
 
 **Оригинальная публикация:**
-<http://www.xenosystems.net/the-monkey-trap/>
+<https://web.archive.org/web/20131209205248/http://www.xenosystems.net/the-monkey-trap/>

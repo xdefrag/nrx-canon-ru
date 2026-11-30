@@ -88,4 +88,4 @@ params:
 И там, где они проваливаются, мы в Theden намерены преуспеть.
 
 **Оригинальная публикация:**
-<http://theden.tv/2013/07/29/the-cathedral-and-the-bizarre-benjamin-crumps-manufactured-consent/>
+<https://web.archive.org/web/20131225115914/http://theden.tv:80/2013/07/29/the-cathedral-and-the-bizarre-benjamin-crumps-manufactured-consent/>

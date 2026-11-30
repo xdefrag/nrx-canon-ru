@@ -59,4 +59,4 @@ params:
 Конец.
 
 **Оригинальная публикация:**
-<http://anarchopapist.wordpress.com/2013/12/03/how-to-look-at-the-world-like-a-neoreactionary-part-7/>
+<https://web.archive.org/web/20140101155030/http://anarchopapist.wordpress.com/2013/12/03/how-to-look-at-the-world-like-a-neoreactionary-part-7/>

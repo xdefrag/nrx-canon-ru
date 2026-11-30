@@ -37,4 +37,4 @@ params:
 Разве христианство, как настаивал Ницше, не неотделимо от этой путаницы?
 
 **Оригинальная публикация:**
-<http://www.xenosystems.net/discrimination/>
+<https://web.archive.org/web/20131204192755/http://www.xenosystems.net/discrimination/>

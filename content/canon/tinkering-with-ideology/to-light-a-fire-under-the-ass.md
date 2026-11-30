@@ -31,4 +31,4 @@ params:
 Что ж, я начинаю чувствовать себя (физически) настолько же потерянным, насколько неясен смысл этой записи, так что придётся на этом закончить. Надеюсь, остатки анестезии в моей системе не затуманили мои мысли до полной невразумительности.
 
 **Оригинальная публикация:**
-<http://raptros.wordpress.com/2013/05/09/to-light-a-fire-under-the-ass-of-the-neoreaction/>
+<https://web.archive.org/web/20131020102627/http://raptros.wordpress.com/2013/05/09/to-light-a-fire-under-the-ass-of-the-neoreaction/>

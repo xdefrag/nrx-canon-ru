@@ -41,4 +41,4 @@ params:
 Продолжение — в [последней части](part-7.html).
 
 **Оригинальная публикация:**
-<http://anarchopapist.wordpress.com/2013/12/02/how-to-look-at-the-world-like-a-neoreactionary-part-6/>
+<https://web.archive.org/web/20131228070949/http://anarchopapist.wordpress.com/2013/12/02/how-to-look-at-the-world-like-a-neoreactionary-part-6/>

@@ -50,4 +50,4 @@ params:
 Женитесь и рожайте детей, все вы.
 
 **Оригинальная публикация:**
-<http://nydwracu.wordpress.com/2013/08/31/burnout/>
+<https://web.archive.org/web/20140331130848/http://nydwracu.wordpress.com/2013/08/31/burnout/>

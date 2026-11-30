@@ -65,4 +65,4 @@ params:
 **ОБНОВЛЕНИЕ 2** (спасибо Moonbattery). Один год «Федерального реестра»:
 
 **Оригинальная публикация:**
-<http://handleshaus.wordpress.com/2013/10/17/inaccessible-is-ungovernable/>
+<https://web.archive.org/web/20140107105436/http://handleshaus.wordpress.com/2013/10/17/inaccessible-is-ungovernable/>

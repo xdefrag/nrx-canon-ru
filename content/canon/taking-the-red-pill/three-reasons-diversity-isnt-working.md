@@ -96,4 +96,4 @@ params:
 Этническое многообразие нашей планеты лучше всего ценить, когда у нас достаточно места расти. Сгонять нас всех в одно место просто не работает.
 
 **Оригинальная публикация:**
-<http://theden.tv/2013/11/22/3-reasons-diversity-isnt-working/>
+<https://web.archive.org/web/20131208180117/http://theden.tv/2013/11/22/3-reasons-diversity-isnt-working/>

@@ -72,4 +72,4 @@ params:
 И мы будем ждать вас и скажем: «Willkommen».
 
 **Оригинальная публикация:**
-<http://handleshaus.wordpress.com/2013/11/22/a-decent-life-for-decent-people/>
+<https://web.archive.org/web/20140102184407/http://handleshaus.wordpress.com/2013/11/22/a-decent-life-for-decent-people/>

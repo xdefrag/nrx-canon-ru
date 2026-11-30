@@ -45,4 +45,4 @@ params:
 Продолжение — в [части 2](part-2.html).
 
 **Оригинальная публикация:**
-<http://anarchopapist.wordpress.com/2013/11/25/how-to-neoreaction/>
+<https://web.archive.org/web/20140107090809/https://anarchopapist.wordpress.com/2013/11/25/how-to-neoreaction/>

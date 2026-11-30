@@ -44,4 +44,4 @@ params:
 О состоянии Штатов говорит то, что коммунисты опередили нас с этими баннерами.
 
 **Оригинальная публикация:**
-<http://theden.tv/2013/08/04/chinese-eugenics-and-why-losers-dont-win/>
+<https://web.archive.org/web/20140126234036/http://theden.tv:80/2013/08/04/chinese-eugenics-and-why-losers-dont-win/>

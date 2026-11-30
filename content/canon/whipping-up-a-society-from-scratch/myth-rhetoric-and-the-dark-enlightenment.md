@@ -52,4 +52,4 @@ Handle говорит: пора отказаться от нашего мило�
 > Либералы/консерваторы… Реакционеры.
 
 **Оригинальная публикация:**
-<http://habitableworlds.wordpress.com/2013/05/21/myth-rhetoric-and-the-dark-enlightenment/>
+<https://web.archive.org/web/20131102154110/http://habitableworlds.wordpress.com/2013/05/21/myth-rhetoric-and-the-dark-enlightenment/>

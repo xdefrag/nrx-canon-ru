@@ -17,4 +17,4 @@ params:
 Удачи.
 
 **Оригинальная публикация:**
-<http://anarchopapist.wordpress.com/neoreactionary-canon/>
+<https://web.archive.org/web/20140127065325/http://anarchopapist.wordpress.com:80/neoreactionary-canon/>
